@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11822.322 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bloom.Communication", "Bloom.Communication\Bloom.Communication.csproj", "{3A99F4D3-0420-90B7-8527-F81D54F068F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bloom.Communication.Test", "Bloom.Communication.Test\Bloom.Communication.Test.csproj", "{A2180607-1D86-D59C-6EB3-CF345AAD6453}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3A99F4D3-0420-90B7-8527-F81D54F068F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A99F4D3-0420-90B7-8527-F81D54F068F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A99F4D3-0420-90B7-8527-F81D54F068F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A99F4D3-0420-90B7-8527-F81D54F068F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2180607-1D86-D59C-6EB3-CF345AAD6453}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2180607-1D86-D59C-6EB3-CF345AAD6453}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2180607-1D86-D59C-6EB3-CF345AAD6453}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2180607-1D86-D59C-6EB3-CF345AAD6453}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AD5EB6C8-6A46-4194-87A9-B7C7E053E95E}
+	EndGlobalSection
+EndGlobal
